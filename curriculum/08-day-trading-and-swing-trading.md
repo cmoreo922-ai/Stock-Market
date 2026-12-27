@@ -31,10 +31,13 @@ knowing the base rate, with money sized so total loss is acceptable tuition.
 
 ## Rules and mechanics (US)
 
-- **Pattern Day Trader (PDT) rule:** 4+ day trades within 5 business days in
-  a **margin** account flags you as a PDT, requiring **$25,000 minimum
-  equity**. Below that, your account gets restricted.
-  - Cash accounts are exempt from PDT, but you can only trade **settled**
+- **Pattern Day Trader (PDT) rule: replaced in 2026.** The old rule flagged
+  4+ day trades in 5 business days and required $25,000. FINRA replaced it
+  with [intraday margin standards](https://www.finra.org/rules-guidance/notices/26-10)
+  effective June 4, 2026. Brokers have until October 20, 2027 to switch, so
+  check which rule yours applies. The lower barrier does not improve the
+  odds above.
+  - Cash accounts were never covered by PDT, but you can only trade **settled**
     cash (T+1) — trading with unsettled funds causes good-faith violations.
 - **Wash sales** (Module 2) get messy fast with frequent trading — every
   loss re-entered within 30 days is disallowed for tax purposes.
@@ -104,7 +107,7 @@ In rough order of body count:
 
 ## Checkpoint
 
-- What is the PDT rule and how do cash accounts differ?
+- What replaced the PDT rule in 2026, and how do cash accounts differ?
 - Why do taxes alone put day traders at a structural disadvantage?
 - What's a daily loss limit and why is it the single most protective rule?
 - Design (on paper) one swing setup: universe, entry, stop, exit, risk %.

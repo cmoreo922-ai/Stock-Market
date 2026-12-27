@@ -8,13 +8,18 @@ beyond optional `yfinance` for live prices in the paper trader.
 - `curriculum/01-07` — core course (foundations → written strategy), read in order
 - `curriculum/08-13` — advanced: day trading, bear markets, global markets,
   strategy playbook, congressional trades, automation/broker APIs
+- `curriculum/14-15` — market history 1792 to today; method for answering
+  "where should my money go?" (follow Module 15 when the owner asks that)
 - `curriculum/GLOSSARY.md` — term definitions
 - `tools/paper_trader.py` — stdlib-only paper-trading CLI; state persists in
   `tools/portfolio.json` (gitignored)
 - `tools/congress_trades.py` — stdlib-only CLI pulling House STOCK Act filing
   indexes from disclosures-clerk.house.gov; caches in `tools/.congress_cache/`
   (gitignored)
+- `tools/market_odds.py` — stdlib-only historical odds from Shiller monthly
+  data on GitHub; caches in `tools/.market_cache/` (gitignored)
 - `journal/TEMPLATE.md` — per-trade journal template
+- `journal/FORECASTS.md` — dated forecasts; score any that have come due
 
 ## Conventions
 

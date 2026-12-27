@@ -18,9 +18,9 @@ in a bull market; the compounding you keep is decided in the bad years.
 
 ## The historical record (S&P 500)
 
-| Bear market | Peak-to-trough | Duration | Time to recover |
+| Bear market | Peak-to-trough | Duration | Peak back to peak |
 |-------------|---------------|----------|-----------------|
-| 1973–74 (oil shock, inflation) | −48% | 21 mo | ~6 yrs nominal |
+| 1973–74 (oil shock, inflation) | −48% | 21 mo | ~7.5 yrs nominal |
 | 1987 (Black Monday crash) | −34% | 3 mo | ~2 yrs |
 | 2000–02 (dot-com bust) | −49% | 31 mo | ~7 yrs |
 | 2007–09 (financial crisis) | −57% | 17 mo | ~5.5 yrs |
@@ -39,6 +39,9 @@ Patterns worth internalizing:
   when it's calmer" reliably fails: calm returns *after* the rebound.
 - Markets bottom **before** the economy improves — typically 4–6 months
   before recession-end. Waiting for good news means buying much higher.
+
+For the full record back to 1792, with the depressions and every recession,
+see [Module 14](14-market-history.md).
 
 ## The anatomy of a cycle
 

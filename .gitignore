@@ -1,3 +1,4 @@
 tools/portfolio.json
 __pycache__/
 tools/.congress_cache/
+tools/.market_cache/

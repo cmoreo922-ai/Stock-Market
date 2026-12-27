@@ -114,4 +114,4 @@ on high turnover. Log everything; assume the first version is wrong.
 - Design your own guardrail table with numbers you'd actually accept, and
   put it in your IPS before any bot exists.
 
-**Back to:** [README](../README.md) · [Module 7 – Building a Strategy](07-building-a-strategy.md)
+**Next:** [Module 14 – Market History, 1792 to Today](14-market-history.md)

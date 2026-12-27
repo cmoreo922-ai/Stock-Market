@@ -47,7 +47,8 @@ Key limitations baked into the system:
 **Investable products that do the mirroring for you:**
 
 - **NANC** — ETF tracking trades disclosed by Democratic members' households.
-- **KRUZ** — same for Republican members' households.
+- **GOP** (called KRUZ until its 2025 ticker change) — same for Republican
+  members' households.
   Both launched 2023, run by Subversive/Unusual Whales, holding ~100–500
   positions rebuilt from disclosures.
 
@@ -65,7 +66,7 @@ Key limitations baked into the system:
   defense stocks, health committees → pharma, banking → banks) — have
   produced eyebrow-raising, well-timed trades repeatedly. Aggregators
   exist precisely because a handful of filers are worth watching.
-- The mirror ETFs (NANC/KRUZ) have roughly tracked the S&P 500 since
+- The mirror ETFs (NANC/GOP) have roughly tracked the S&P 500 since
   launch, with NANC ahead of it in some periods largely due to being
   overweight the same mega-cap tech an index investor already owns.
 
